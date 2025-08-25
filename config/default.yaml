@@ -1,0 +1,57 @@
+openai:
+  api_key_env: "OPENAI_API_KEY"
+  model: "gpt-4o-mini"
+  temperature: 0
+
+router:
+  routing_model: "gpt-4o-mini"
+  confidence_threshold: 0.7
+
+agents:
+  table_qa:
+    enabled: true
+    engine: "PandasQueryEngine"
+    max_rows_display: 50
+  summary:
+    enabled: true
+    max_context_length: 4000
+    include_trends: true
+  search:
+    enabled: true
+    max_results: 10
+    include_anchors: true
+  normalize:
+    enabled: true
+    supported_units: ["mg/dL", "mmol/L", "g/L", "µg/dL", "ng/mL", "pg/mL"]
+
+retrieval:
+  embedding_model: "sentence-transformers/all-MiniLM-L6-v2"
+  reranker_model: "cross-encoder/ms-marco-MiniLM-L-6-v2"
+  chunk_size: 512
+  chunk_overlap: 50
+  top_k_dense: 10
+  top_k_sparse: 10
+  final_contexts: 6
+
+scoring:
+  bm25_weight: 0.6
+  embedding_weight: 0.4
+
+evaluation:
+  min_precision: 0.75
+  min_recall: 0.70
+  min_faithfulness: 0.90
+  min_table_qa_accuracy: 0.95
+  min_unit_consistency: 0.98
+
+paths:
+  storage: "./storage"
+  output: "./output"
+  data: "./data"
+  protocols: "./data/protocols"
+
+chunking:
+  max_chunks_per_doc: 20
+  min_chunk_size: 4
+  chunk_size_percentage: 0.05
+

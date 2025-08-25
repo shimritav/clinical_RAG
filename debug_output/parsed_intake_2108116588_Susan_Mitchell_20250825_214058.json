@@ -1,0 +1,140 @@
+{
+  "file_path": "C:\\Users\\shimr\\PycharmProjects\\AI_dev_course\\final_project\\data\\2108116588_Susan_Mitchell\\intake_2108116588_Susan_Mitchell.pdf",
+  "pages": [
+    {
+      "page_number": 1,
+      "text": "Healing Hearts Program Intake\nPATIENT INFORMATION\nPatient ID: 2108116588\nPatient Name: Susan Mitchell (Preferred name: Sue)\nDate of Birth: July 2, 1955 (70 years old)\nDate of Intake: August 21, 2025\nLocation: San Francisco, USA\nMarital Status: Widowed\nOccupation: Retired librarian\nPERSONAL BACKGROUND\nSusan Mitchell is a 70-year-old retired librarian who lives independently in San\nFrancisco. Widowed for several years, she maintains close and regular contact with\nher adult children and grandchildren, and her daily routine is quiet and structured.\nShe reports moderate daytime fatigue that she associates with poor-quality sleep,\naveraging about five hours per night, yet she remains motivated to stay active with\nher grandchildren and preserve her independence.\nCARDIOVASCULAR HISTORY\nSue was diagnosed with mild congestive heart failure in May 2021 after\nhospitalization for fluid retention and shortness of breath. Since then, she has\nremained clinically stable on medical therapy. She completed a course of cardiac\nrehabilitation in July 2021 at St. Mary’s Cardiac Center and experienced improved\nexercise tolerance. Family history is notable for maternal hypertension diagnosed at\nage 62 and controlled with medication. She has a documented allergy to sulfa drugs.\nCURRENT SYMPTOMS\nHer current symptoms include shortness of breath about once weekly, rated 4/10 in\nseverity, typically triggered by exertion or occurring at night. She reports intermittent\nleg swelling rated 3/10 that worsens toward the end of the day and after high-sodium\nmeals. Daily fatigue rated 5/10 is most pronounced in the mornings and is likely\nrelated to short and inconsistent sleep. Overall, the pattern is consistent with New\nYork Heart Association (NYHA) Class II heart failure, reflecting slight limitation of\nphysical activity with comfort at rest.",
+      "sections": [
+        {
+          "line_number": 2,
+          "text": "PATIENT INFORMATION",
+          "full_line": "PATIENT INFORMATION"
+        },
+        {
+          "line_number": 10,
+          "text": "PERSONAL BACKGROUND",
+          "full_line": "PERSONAL BACKGROUND"
+        },
+        {
+          "line_number": 17,
+          "text": "CARDIOVASCULAR HISTORY",
+          "full_line": "CARDIOVASCULAR HISTORY"
+        },
+        {
+          "line_number": 24,
+          "text": "CURRENT SYMPTOMS",
+          "full_line": "CURRENT SYMPTOMS"
+        }
+      ],
+      "word_count": 273
+    },
+    {
+      "page_number": 2,
+      "text": "LIFESTYLE AND HABITS\nNutrition\nSue follows a Mediterranean-style dietary pattern centered on fish, vegetables,\nlegumes, olive oil, and whole grains, generally eating three meals per day with\nlimited processed foods. She has observed that high-sodium meals precipitate ankle\nswelling and therefore attempts to limit visibly salty foods and condiments, selecting\nsimpler preparations when eating with family.\nPhysical Activity\nHer activity level is light but consistent. She typically completes three sessions per\nweek of approximately 25 minutes each, rotating between gentle yoga and walking\non level ground in her neighborhood or local parks. A brief warm-up and a\ncomfortable, conversational pace allow her to exercise without provoking excessive\nshortness of breath; she slows or pauses when needed and resumes once breathing\nnormalizes.\nSleep Routine\nSue reports an average of about five hours of sleep per night with variable quality,\nand she often wakes feeling unrefreshed with morning-predominant fatigue. To\nminimize sleep disruption she times her single daily caffeinated beverage earlier in\nthe day and avoids alcohol and nicotine. Specific details regarding bedtime and\nwake-time regularity, the presence of daytime naps, or nocturnal breathing\nsymptoms are not documented in this intake and can be clarified at follow-up, as\nsleep duration and quality appear to influence her perceived energy and activity\ntolerance.\nSubstances\nShe has never smoked, does not drink alcohol, and consumes about one cup of\ncaffeinated beverage per day, which she schedules earlier to reduce the risk of sleep\ninterference.\nPSYCHOLOGICAL AND EMOTIONAL WELL-BEING\nSocially, Sue benefits from strong family support; she is closely connected to her\nchildren and grandchildren and often frames her health goals around participating in\nfamily activities such as park walks. This network appears to be a protective factor\nthat reinforces adherence to routines and activity plans.\nEmotionally, her tone during intake is described as motivated and future-oriented,\nwith independence identified as an important personal value. Fatigue and poor sleep\noccasionally diminish her daytime energy and may contribute to transient frustration,",
+      "sections": [
+        {
+          "line_number": 1,
+          "text": "LIFESTYLE AND HABITS",
+          "full_line": "LIFESTYLE AND HABITS"
+        }
+      ],
+      "word_count": 324
+    },
+    {
+      "page_number": 3,
+      "text": "but there is no documentation of persistent low mood, anxiety, or other affective\nsymptoms in the intake notes. No formal mood or anxiety screening results are\nrecorded at this visit. Overall, her social engagement and goal focus suggest good\ncoping resources, with sleep quality emerging as the main modifiable factor likely to\ninfluence perceived vitality.\nDRUGS AND SUPPLEMENTS\nDrug Dose & Frequency Indication Notes\nFurosemide 20 mg qd Fluid retention Loop diuretic\nMetoprolol 25 mg bid CHF management Beta-blocker\nSupplement Dose & Frequency\nMagnesium 200 mg qd\nAdherence: Good to excellent.\nGOALS AND MOTIVATION\nPrimary goals are to reduce fluid retention and improve daily energy. Secondary\ngoals include walking comfortably with her grandchildren and, if feasible, reducing\nreliance on diuretics while maintaining stability. She remains strongly motivated by\nfamily involvement and the desire to maintain independence.",
+      "sections": [
+        {
+          "line_number": 6,
+          "text": "DRUGS AND SUPPLEMENTS",
+          "full_line": "DRUGS AND SUPPLEMENTS"
+        },
+        {
+          "line_number": 13,
+          "text": "GOALS AND MOTIVATION",
+          "full_line": "GOALS AND MOTIVATION"
+        }
+      ],
+      "word_count": 136
+    }
+  ],
+  "tables": [
+    {
+      "table_id": "table_2_0",
+      "page_number": 2,
+      "table_type": "medications",
+      "dataframe": {
+        "columns": [
+          "Drug",
+          "Dose & Frequency",
+          "Indication",
+          "Notes"
+        ],
+        "data": [
+          [
+            "Furosemide",
+            "20 mg qd",
+            "Fluid retention",
+            "Loop diuretic"
+          ],
+          [
+            "Metoprolol",
+            "25 mg bid",
+            "CHF management",
+            "Beta-blocker"
+          ]
+        ],
+        "shape": [
+          2,
+          4
+        ],
+        "dtypes": {
+          "Drug": "object",
+          "Dose & Frequency": "object",
+          "Indication": "object",
+          "Notes": "object"
+        }
+      },
+      "row_count": 2,
+      "column_count": 4,
+      "header_row": 1
+    },
+    {
+      "table_id": "table_2_1",
+      "page_number": 2,
+      "table_type": "medications",
+      "dataframe": {
+        "columns": [
+          "Supplement",
+          "Dose & Frequency"
+        ],
+        "data": [
+          [
+            "Magnesium",
+            "200 mg qd"
+          ]
+        ],
+        "shape": [
+          1,
+          2
+        ],
+        "dtypes": {
+          "Supplement": "object",
+          "Dose & Frequency": "object"
+        }
+      },
+      "row_count": 1,
+      "column_count": 2,
+      "header_row": 1
+    }
+  ],
+  "metadata": {
+    "file_name": "intake_2108116588_Susan_Mitchell.pdf",
+    "file_size": 128871,
+    "page_count": 3,
+    "title": null,
+    "author": "Shimrit Aviv",
+    "subject": null,
+    "creator": "Microsoft® Word for Microsoft 365"
+  }
+}

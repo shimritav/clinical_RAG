@@ -1,0 +1,33 @@
+# Core dependencies
+langchain>=0.1.0
+langchain-openai>=0.0.5
+llama-index>=0.9.0
+openai>=1.0.0
+
+# Retrieval and embeddings
+sentence-transformers>=2.2.0
+faiss-cpu>=1.7.4
+rank-bm25>=0.2.2
+
+# PDF processing
+pdfplumber>=0.9.0
+camelot-py[cv]>=0.11.0
+tabula-py>=2.8.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+pydantic>=2.0.0
+
+# Evaluation
+ragas>=0.1.0
+pytest>=7.0.0
+
+# CLI and utilities
+click>=8.1.0
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Optional: GPU support for FAISS
+# faiss-gpu>=1.7.4
+
