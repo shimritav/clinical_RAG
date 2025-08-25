@@ -9,9 +9,9 @@ output/
 logs/
 
 # Data files (keep structure, ignore content)
-data/*/lab_report_*.pdf
-data/*/intake_*.pdf
-data/protocols/*.pdf
+# data/*/lab_report_*.pdf
+# data/*/intake_*.pdf
+# data/protocols/*.pdf
 
 # Python
 __pycache__/
